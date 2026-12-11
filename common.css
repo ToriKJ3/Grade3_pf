@@ -1148,28 +1148,14 @@ button {
     overflow: hidden;
     padding: clamp(44px, 7vw, 92px) clamp(24px, 5vw, 64px);
     border-radius: 32px;
-    background: #0f1419;
-    color: #fff;
+    background: var(--bg-soft);
+    color: var(--text);
+    border: 1px solid var(--line);
     text-align: center;
 }
 
-[data-theme="dark"] .contact-card {
-    background: #13171c;
-    border: 1px solid var(--line);
-}
-
-.contact-card::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background:
-        radial-gradient(55% 75% at 50% 0%, rgba(52, 211, 153, .3), transparent 70%),
-        radial-gradient(40% 60% at 90% 100%, rgba(45, 212, 191, .16), transparent 70%);
-}
-
 .contact-card .eyebrow {
-    color: #6ee7b7;
+    color: var(--brand-ink);
 }
 
 .contact-card h2 {
@@ -1183,7 +1169,7 @@ button {
     max-width: 520px;
     margin: 16px auto 38px;
     font-size: 1.08rem;
-    color: rgba(255, 255, 255, .7);
+    color: var(--text-2);
 }
 
 .contact-links {
@@ -1200,12 +1186,12 @@ button {
     height: 54px;
     padding: 0 24px;
     border-radius: 999px;
-    border: 1px solid rgba(255, 255, 255, .16);
-    background: rgba(255, 255, 255, .07);
-    color: #fff;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--text);
     font-weight: 620;
     text-decoration: none;
-    transition: transform .25s var(--ease), background-color .2s;
+    transition: transform .25s var(--ease), background-color .2s, border-color .2s;
 }
 
 .contact-links a svg {
@@ -1216,17 +1202,19 @@ button {
 
 .contact-links a:hover {
     transform: translateY(-2px);
-    background: rgba(255, 255, 255, .14);
+    background: var(--brand-soft);
+    border-color: var(--brand-ink);
 }
 
 .contact-links a.primary {
-    border-color: #fff;
-    background: #fff;
-    color: #0f1419;
+    border-color: var(--text);
+    background: var(--text);
+    color: var(--bg);
 }
 
 .contact-links a.primary:hover {
-    background: #e8fbf2;
+    background: var(--brand-ink);
+    border-color: var(--brand-ink);
 }
 
 /* ============ 푸터 ============ */
@@ -1956,8 +1944,7 @@ details[open] > summary i { rotate: 45deg; }
 .closing h2 { font-weight: 730; font-size: clamp(2rem,5vw,4rem); }
 .closing .sub { font-size: .92rem; }
 .contact { padding-bottom: 72px; }
-.contact-card { border-radius: 16px; box-shadow: none; background: var(--bg-soft); }
-.contact-card::before { display: none; }
+.contact-card { border-radius: 16px; box-shadow: none; }
 .index-rail a { padding: 12px 0; }
 .index-rail .tick::after { background: var(--brand); }
 .index-rail a.on::before,.index-rail a:focus-visible::before { opacity: 1; transform: translateY(-50%); }
