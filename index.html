@@ -5,8 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>전경준 · Portfolio</title>
-    <meta name="description" content="경기자동차과학고 3학년 전경준의 소프트웨어 개발 포트폴리오. Flutter 앱, 웹 서비스, 데이터 분석 프로젝트 모음.">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="호기심에서 시작해서 쓰이는 것으로 끝냅니다. 전경준의 프로젝트, 실제 운영 서비스, 그리고 만드는 과정.">
+    <meta name="theme-color" content="#f7f7f2">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="common.css">
@@ -22,13 +23,15 @@
 </head>
 
 <body>
+    <a class="skip-link" href="#dev-projects">프로젝트로 바로가기</a>
     <!-- ============ 네비게이션 ============ -->
     <header class="nav" id="nav">
         <div class="nav-inner">
             <a href="#hero" class="nav-logo" aria-label="맨 위로"><span class="logo-mark">J</span><span>JeonKJ<span class="logo-dot">.dev</span></span></a>
             <nav class="nav-menu" id="navMenu" aria-label="주 메뉴">
+                <a href="#dev-projects">프로젝트</a>
+                <a href="#impact">성과</a>
                 <a href="#about">소개</a>
-                <a href="#dev-projects">개발 프로젝트</a>
                 <a href="#activities">활동</a>
                 <a href="#resume">이력</a>
                 <a href="#contact">연락처</a>
@@ -48,61 +51,72 @@
     <!-- ============ 좌측 인덱스 레일 ============
          눈금 하나가 섹션 하나다. 현재 섹션만 길게 늘어나고 그 안이 채워진다. -->
     <nav class="index-rail" id="indexRail" aria-label="섹션 바로가기">
+        <a href="#dev-projects" data-label="프로젝트" aria-label="프로젝트 섹션으로 이동"><span class="tick"></span></a>
+        <a href="#impact" data-label="성과" aria-label="성과 섹션으로 이동"><span class="tick"></span></a>
         <a href="#about" data-label="소개" aria-label="소개 섹션으로 이동"><span class="tick"></span></a>
-        <a href="#dev-projects" data-label="개발 프로젝트" aria-label="개발 프로젝트 섹션으로 이동"><span class="tick"></span></a>
-        <a href="#activities" data-label="활동 &amp; 경험" aria-label="활동 &amp; 경험 섹션으로 이동"><span class="tick"></span></a>
-        <a href="#resume" data-label="이력 · 성적 · 자격" aria-label="이력 · 성적 · 자격 섹션으로 이동"><span class="tick"></span></a>
+        <a href="#activities" data-label="활동" aria-label="활동 섹션으로 이동"><span class="tick"></span></a>
+        <a href="#resume" data-label="이력" aria-label="이력 섹션으로 이동"><span class="tick"></span></a>
         <a href="#contact" data-label="연락처" aria-label="연락처 섹션으로 이동"><span class="tick"></span></a>
     </nav>
 
     <main>
-    <!-- ============ 히어로 ============ -->
     <section id="hero" class="hero">
-        <div class="hero-bg" aria-hidden="true">
-            <span class="blob b1"></span>
-            <span class="blob b2"></span>
-            <span class="blob b3"></span>
-            <span class="hero-grid"></span>
-        </div>
-
-        <div class="container hero-inner">
-            <div class="hero-copy">
-                <span class="pill"><i class="pulse" aria-hidden="true"></i>경기자동차과학고 3학년 · 소프트웨어 개발</span>
-                <h1 class="hero-title"><span class="line">안녕하세요,</span><span class="line"><span class="hero-name">전경준</span>입니다</span></h1>
-                <p class="hero-lead">배운 것을 <strong>직접 코드로 만들어</strong> 세상에 내놓는 개발자입니다.</p>
-                <div class="hero-cta">
-                    <a href="#dev-projects" class="btn btn-solid">개발 프로젝트 보기
-                        <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-                    <a href="#contact" class="btn btn-ghost">연락하기</a>
+        <div class="container">
+            <div class="studio-heading"><span>JEON KYUNG JUN · PORTFOLIO</span><span class="studio-edition">SELECTED WORKS / 2025—2026</span></div>
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="hero-byline"><i class="pulse" aria-hidden="true"></i>전경준, 학생이자 개발자</p>
+                    <h1 class="hero-title"><span class="line">호기심에서</span><span class="line">시작해서,</span><span class="line hero-name">쓰이는 것으로.</span></h1>
+                    <p class="hero-lead">배운 것을 <strong>직접 코드로 만들어</strong><br>세상에 내놓는 개발자입니다.</p>
+                    <div class="hero-cta"><a href="#dev-projects" class="btn btn-solid">만든 것 둘러보기 <span aria-hidden="true">↗</span></a><a href="#about" class="hero-about">어떤 사람이냐면요 <span aria-hidden="true">↓</span></a></div>
+                </div>
+                <div class="hero-visual" aria-label="직접 만든 프로젝트 미리보기">
+                    <div class="orbit" aria-hidden="true"><span>✦</span></div>
+                    <div class="studio-coordinate" aria-hidden="true">CURIOSITY → CODE → EVERYDAY</div>
+                    <button class="desk-window desk-main" type="button" data-project="두루문서" aria-label="두루문서 프로젝트 자세히 보기">
+                        <span class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>durudocs.hwp</span><span>↗</span></span>
+                        <img src="images/projects/durudocs.jpg" width="1440" height="960" alt="직접 만든 두루문서 편집기에서 샘플 문서를 편집하는 화면" fetchpriority="high">
+                        <span class="desk-caption">01 / 두루문서 <span>문서를 자유롭게.</span></span>
+                    </button>
+                    <button class="desk-phone" type="button" data-project="Dojae" aria-label="Dojae 프로젝트 자세히 보기"><img src="images/projects/dojae.png" width="1320" height="2868" alt="Dojae 앱의 초기 출결과 일정 화면 · 2026년 5월"><span>Dojae · 매일 쓰이는 앱</span></button>
+                    <div class="desk-note" aria-hidden="true"><svg viewBox="0 0 92 60" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 39L18 12l17 11q11-5 22 0l17-11-3 27q-25 23-50 0Z"/><path d="M31 34h1m27 0h1M42 39l4 3 4-3m-4 3v4m-29-8-12-3m13 10L5 48m70-10 12-3m-13 10 13 3"/></svg><span>작은 호기심도<br>일단 만들어보기.</span></div>
                 </div>
             </div>
-
-            <div class="hero-visual">
-                <div class="parallax" data-depth="10">
-                    <div class="now-card">
-                        <div class="now-head">
-                            <span class="now-title"><i class="pulse" aria-hidden="true"></i>지금 운영 중</span>
-                            <span class="now-count" id="nowCount"></span>
-                        </div>
-                        <ul class="now-list" id="nowList"></ul>
-                        <div class="now-foot">실제로 쓰이고 있는 서비스예요. 누르면 자세히 볼 수 있어요.</div>
-                    </div>
-                </div>
-                <div class="float-chip fc2 parallax" data-depth="16"><b>60+</b> 기술 스택</div>
-            </div>
-        </div>
-
-        <div class="marquee" id="marquee">
-            <div class="marquee-track" id="marqueeTrack"></div>
+            <div class="hero-bottom"><span><b data-count="projects">15</b>개의 프로젝트, 계속 만드는 중</span><a href="#dev-projects">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
         </div>
     </section>
 
-    <!-- ============ 소개 ============ -->
+    <section id="dev-projects" class="section selected-work">
+        <div class="container">
+            <div class="section-head section-head-split"><div><span class="eyebrow"><b>01</b>Selected work</span><h2>직접 만든 것들.</h2></div><p>일상의 불편부터 개인적인 호기심까지.<br>기획하고, 만들고, 계속 다듬는 작업들입니다.</p></div>
+            <div id="featured"></div>
+            <div class="selected-grid" id="selectedGrid"></div>
+            <details class="project-archive" id="projectArchive"><summary><span>더 많은 작업들 <b data-count="projects">15</b></span><span class="disclosure-label"><span class="when-closed">전체 프로젝트 보기</span><span class="when-open">목록 접기</span><i aria-hidden="true">+</i></span></summary>
+                <div class="archive-toolbar"><p>작은 실험부터 운영 중인 서비스까지.</p><div class="project-filters" role="group" aria-label="프로젝트 필터"><button type="button" data-filter="all" aria-pressed="true">전체</button><button type="button" data-filter="running" aria-pressed="false">운영 중</button></div></div>
+                <div class="archive-grid" id="devGrid"></div>
+                <p class="archive-result" id="archiveResult" role="status"></p>
+            </details>
+        </div>
+    </section>
+
+    <section id="impact" class="section impact-section">
+        <div class="container">
+            <div class="section-head"><span class="eyebrow"><b>02</b>Beyond the screen</span><h2>화면 밖에서도,<br>의미 있는 결과로.</h2></div>
+            <div class="impact-grid">
+                <figure class="impact-photo"><img src="images/aisw-robot.jpg" alt="AI·SW 고교 챌린지 본선에 전시한 Flood Zero 로봇" width="1200" height="1600" loading="lazy"><figcaption><span>FLOOD ZERO</span><span>팀 객체지향원툴 · 본선 전시</span></figcaption></figure>
+                <div class="impact-copy"><span class="award-kicker">2026 AI·SW 고교 챌린지</span><h3>최우수상<span>과학기술정보통신부<br>장관상</span></h3><p>거름망의 낙엽·쓰레기를 AI로 인식해<br>자동 수거하는 침수 예방 로봇.</p><button class="text-link" type="button" data-project="Flood Zero">만든 과정과 수상 기록 <span aria-hidden="true">↗</span></button>
+                    <div class="impact-facts"><div><strong>25<span>명</span></strong><p>학생과 함께 쓰는 Dojae<br><small>교사 8명 · 기업 13개</small></p></div><div><strong data-count="running">5</strong><p>지금 운영 중인 서비스<br><small>배포 이후에도 계속 개선</small></p></div></div>
+                </div>
+            </div>
+            <div class="scholarship-strip"><span>배움의 과정을 응원받았습니다.</span><p>KPAI 재단 장학생 <span aria-hidden="true">/</span> 시흥시인재양성재단 장학생</p></div>
+        </div>
+    </section>
+
     <section id="about" class="section section-soft">
         <div class="container">
             <div class="section-head">
-                <span class="eyebrow"><b>01</b>About</span>
-                <h2>소개</h2>
+                <span class="eyebrow"><b>03</b>About me</span>
+                <h2>관심은 넓게,<br>탐구는 깊게.</h2>
             </div>
 
             <div class="about-grid">
@@ -129,24 +143,21 @@
                 </div>
 
                 <div class="about-main">
-                    <div class="stats">
-                        <div class="card stat reveal"><span class="num">15</span><span class="label">개발 프로젝트</span></div>
-                        <div class="card stat reveal" style="--d:.08s"><span class="num">4</span><span class="label">라이브 서비스</span></div>
-                        <div class="card stat reveal" style="--d:.16s"><span class="num">60+</span><span class="label">기술 스택</span></div>
-                    </div>
+
 
                     <article class="card intro-card reveal">
                         <h3>저에 대해서</h3>
                         <p>안녕하세요! 저는 세상을 이해하기 위해 탐구하고, 더 나은 답을 찾기 위해 끊임없이 질문하는 학생입니다.</p>
-                        <p>제 삶의 철학은 <strong class="hl">"확신에 머무르지 않고, 탐구와 검증을 통해 더 나은 이해에 도달하기</strong>입니다.</p>
-                        <p>저는 프로그래밍과 인공지능부터 수학, 과학, 언어, 음악에 이르기까지 다양한 분야에 관심을 가지고 있습니다. <br>서로 다른 분야의 지식이 어떻게 연결되는지 탐구하고, 주장과 사실을 구분하며, 근거를 바탕으로 판단하는 과정을 중요하게 생각합니다. <br>또한 자신의 판단 역시 오류의 가능성을 지닌다는 사실을 인식하고, 새로운 증거와 관점을 통해 생각을 수정하는 것을 배움의 중요한 과정으로 여깁니다.</p>
+                        <p>제 삶의 철학은 <strong class="hl">"확신에 머무르지 않고, 탐구와 검증을 통해 더 나은 이해에 도달하기"</strong>입니다.</p>
+                        <details class="intro-more"><summary>제가 생각하는 배움과 개발 <span aria-hidden="true">+</span></summary><div class="intro-full"><p>저는 프로그래밍과 인공지능부터 수학, 과학, 언어, 음악에 이르기까지 다양한 분야에 관심을 가지고 있습니다. <br>서로 다른 분야의 지식이 어떻게 연결되는지 탐구하고, 주장과 사실을 구분하며, 근거를 바탕으로 판단하는 과정을 중요하게 생각합니다. <br>또한 자신의 판단 역시 오류의 가능성을 지닌다는 사실을 인식하고, 새로운 증거와 관점을 통해 생각을 수정하는 것을 배움의 중요한 과정으로 여깁니다.</p>
                         <p>이러한 탐구는 실제 구현으로 이어집니다. <br>일상과 학교 현장에서 해결할 문제를 발견하면 직접 기획하고 개발하여 배포 가능한 소프트웨어로 완성합니다. <br>저에게 개발은 단순히 코드를 작성하는 일이 아니라, 문제를 정의하고 가설을 검증하며 더 나은 해결책을 찾아가는 과정입니다.</p>
-                        <p>앞으로도 <br><strong class="hl">지식의 경계를 넓히고</strong> <br><strong class="hl">기술과 논리를 활용해 복잡한 문제를 해결하며</strong> <br><strong class="hl">끊임없는 학습과 성찰</strong>을 통해 더 나은 결과를 만들어 가고자 합니다.</p>
+                        <p>앞으로도 <br><strong class="hl">지식의 경계를 넓히고</strong> <br><strong class="hl">기술과 논리를 활용해 복잡한 문제를 해결하며</strong> <br><strong class="hl">끊임없는 학습과 성찰</strong>을 통해 더 나은 결과를 만들어 가고자 합니다.</p></div></details>
                     </article>
                 </div>
             </div>
 
-            <div class="card stack reveal">
+            <div class="skill-intro"><span class="eyebrow">Tools I build with</span><h3>아이디어에 맞는 도구를 고릅니다.</h3><div class="skill-highlights"><span>Flutter · Dart</span><span>React · TypeScript</span><span>Python · AI</span><span>Firebase</span></div></div>
+            <details class="stack-disclosure"><summary><span>사용해 본 기술 전체 <b data-count="skills"></b></span><span aria-hidden="true">+</span></summary><div class="card stack">
                 <div class="stack-head">
                     <h3>기술 스택</h3>
                     <p class="skill-note">지금까지 만든 프로젝트에서 실제로 써 본 것만 적었습니다.</p>
@@ -259,49 +270,31 @@
                         <span class="skill-tag" data-skill="키프레임 애니메이션 제작">After Effects</span>
                     </div>
                 </div>
-            </div>
+            </div></details>
         </div>
     </section>
 
-    <!-- ============ 개발 프로젝트 ============ -->
-    <section id="dev-projects" class="section">
-        <div class="container">
-            <div class="section-head">
-                <span class="eyebrow"><b>02</b>Projects · 2025 – 2026</span>
-                <h2>개발 프로젝트</h2>
-            </div>
-            <p class="section-sub">직접 기획하고 개발·배포한 소프트웨어 프로젝트입니다. 기획부터 개발, 배포까지 손수 진행했으며 4개 서비스는 실제로 운영 중입니다.</p>
-
-            <!-- 영상이 있는 프로젝트를 맨 위에 크게 보여준다 -->
-            <div id="featured"></div>
-
-            <div class="projects-grid" id="devGrid"></div>
-        </div>
-    </section>
-
-    <!-- ============ 활동 & 경험 ============ -->
     <section id="activities" class="section section-soft">
         <div class="container">
             <div class="section-head">
-                <span class="eyebrow"><b>03</b>Activities</span>
-                <h2>활동 &amp; 경험</h2>
+                <span class="eyebrow"><b>04</b>Field notes</span>
+                <h2>만드는 사람의 기록.</h2>
             </div>
-            <p class="section-sub">대회·동아리·도제 실습까지, 2024년부터 쌓아온 활동을 시간 순으로 정리했습니다. 카드를 누르면 자세한 내용을 볼 수 있습니다.</p>
+            <p class="section-sub">대회·동아리·도제 실습까지, 2024년부터 쌓아온 활동입니다. 주요 경험을 먼저 살펴보고, 전체 기록은 시간 순으로 펼쳐볼 수 있습니다.</p>
 
-            <div class="tl-legend reveal">
+
+
+            <div class="activity-highlights" id="activityHighlights"></div><details class="activity-archive"><summary>시간 순으로 모든 활동 보기 <span aria-hidden="true">+</span></summary>            <div class="tl-legend">
                 <span class="tl-legend-item"><i class="tl-dot-star"></i>주요 활동</span>
                 <span class="tl-legend-item"><i class="tl-dot-live"></i>진행 중</span>
-            </div>
-
-            <div class="timeline" id="activityTimeline"></div>
+            </div><div class="timeline" id="activityTimeline"></div></details>
         </div>
     </section>
 
-    <!-- ============ 이력 / 성적 ============ -->
     <section id="resume" class="section">
         <div class="container">
             <div class="section-head">
-                <span class="eyebrow"><b>04</b>Resume</span>
+                <span class="eyebrow"><b>05</b>Background</span>
                 <h2>이력 · 성적 · 자격</h2>
             </div>
 
@@ -313,7 +306,7 @@
                     <div class="cert-date">직무발명 제안서 초안 작성</div>
                 </div>
                 <div class="cert-item">
-                    <div class="cert-name">15개 소프트웨어 프로젝트 개발 · 4개 서비스 라이브 배포</div>
+                    <div class="cert-name"><span data-count="projects">15</span>개 소프트웨어 프로젝트 개발 · <span data-count="running">5</span>개 서비스 운영</div>
                     <div class="cert-date">Flutter 앱 · 웹 서비스 · 데이터 분석 · 3D 게임</div>
                 </div>
                 <div class="cert-item">
@@ -446,16 +439,13 @@
         </div>
     </section>
 
-    <!-- ============ 맺음말 ============
-         스크롤이 문장을 한 단어씩 끌어내린다. -->
     <section class="closing" id="closing">
         <div class="container">
             <h2>호기심에서 시작해서<br><span class="accent">쓰이는 것으로</span> 끝냅니다.</h2>
-            <p class="sub"><i class="pulse" aria-hidden="true"></i>지금도 5개의 프로젝트가 실제로 돌아가고 있습니다.</p>
+            <p class="sub"><i class="pulse" aria-hidden="true"></i>지금도 <b data-count="running">5</b>개의 서비스가 실제로 돌아가고 있습니다.</p>
         </div>
     </section>
 
-    <!-- ============ 연락처 ============ -->
     <section id="contact" class="contact">
         <div class="container">
             <div class="contact-card reveal">
@@ -1122,27 +1112,25 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
         const ARROW = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
         const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.6v14.8a1 1 0 0 0 1.5.86l12.4-7.4a1 1 0 0 0 0-1.72L8.5 3.74A1 1 0 0 0 7 4.6z"/></svg>';
 
-        /* 히어로 오른쪽 — 지금 실제로 돌아가고 있는 서비스 */
-        function renderNow() {
-            const list = devProjects.map((p, i) => ({ p, i })).filter(o => isRunning(o.p));
-            document.getElementById('nowCount').textContent = list.length + ' services';
-            document.getElementById('nowList').innerHTML = list.map(({ p, i }) => `
-                <li><button class="now-row" type="button" style="--tint:${p.accent}" onclick="openModal('dev',${i})" aria-label="${esc(p.title)} 자세히 보기">
-                    <span class="now-ico" aria-hidden="true">${p.emoji}</span>
-                    <span class="now-txt"><b>${esc(shortTitle(p.title))}</b><span>${esc(subTitle(p.title) || p.tagline)}</span></span>
-                    <span class="status"><i></i>${p.live ? 'LIVE' : '운영 중'}</span>
-                </button></li>`).join('');
+        const presentation = {
+            'Jari': { cover: 'images/jari-guide.jpg', alt: 'Jari 자리 배치와 상태 안내 화면', kind: '실시간 웹 서비스', result: '자리 배치에서 호출까지, 하나의 화면으로.' },
+            'Dojae': { cover: 'images/projects/dojae.png', alt: 'Dojae 학생용 앱의 초기 출결 화면 · 2026년 5월', kind: 'Flutter 앱 · 웹 콘솔', result: '출결 · 일정 · 소통을 하나의 서비스로' },
+            '두루문서': { cover: 'images/projects/durudocs.jpg', alt: '두루문서 편집 화면 · 소개용 샘플 문서', kind: '데스크톱 문서 편집기', result: '9개 형식 열기 · 10개 형식 내보내기' },
+            'Stockfish 복기': { cover: 'images/projects/stockfish.jpg', alt: 'Stockfish 체스 복기 웹앱의 보드 화면', kind: '체스 분석 웹앱' },
+            'RPG 게임 제작': { cover: 'images/projects/rpg.png', alt: '직접 제작한 Unity 초원 프로토타입 플레이 화면', kind: '3D 게임 · 제작 중' },
+            'Flood Zero': { cover: 'images/aisw-robot.jpg', alt: 'Flood Zero 본선 전시 로봇', kind: 'AI · 로보틱스' }
+        };
+        function syncCounts() {
+            const values = { projects: devProjects.length, running: devProjects.filter(isRunning).length,
+                skills: document.querySelectorAll('.stack .skill-tag').length };
+            document.querySelectorAll('[data-count]').forEach(el => { el.textContent = values[el.dataset.count]; });
         }
-
-        /* 히어로 아래 — 프로젝트 이름이 끝없이 흐르는 띠 (같은 줄을 두 번 이어 붙여 이음매를 없앤다) */
-        function renderMarquee() {
-            const items = devProjects.map((p, i) =>
-                `<button class="mq-item" type="button" style="--tint:${p.accent}" onclick="openModal('dev',${i})"><span class="e" aria-hidden="true">${p.emoji}</span>${esc(shortTitle(p.title))}</button>`
-            ).join('');
-            document.getElementById('marqueeTrack').innerHTML =
-                `<div class="mq-group">${items}</div>` +
-                `<div class="mq-group" aria-hidden="true">${items.replace(/<button /g, '<button tabindex="-1" ')}</div>`;
-        }
+        document.addEventListener('click', e => {
+            const button = e.target.closest('[data-project]');
+            if (!button) return;
+            const i = devProjects.findIndex(p => shortTitle(p.title) === button.dataset.project);
+            if (i >= 0) openModal('dev', i);
+        });
 
         /* 유튜브 영상 — 썸네일만 먼저 보여주고, 누를 때 플레이어를 불러온다 */
         function videoFacade(v) {
@@ -1166,57 +1154,37 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
             f.replaceWith(box);
         });
 
-        /* 영상이 있는 프로젝트를 목록 맨 위에 크게 */
         function renderFeatured() {
-            const box = document.getElementById('featured');
-            const i = devProjects.findIndex(p => p.video);
-            if (i < 0) { box.remove(); return; }
-            const p = devProjects[i];
-            box.className = 'featured reveal';
-            box.style.setProperty('--tint', p.accent);
-            box.innerHTML = `
-                <div class="feat-copy">
-                    <span class="feat-label">▶ 영상으로 보는 프로젝트</span>
-                    <h3>${esc(p.title)}</h3>
-                    <p class="feat-tagline">${esc(p.tagline)}</p>
-                    <ul class="feat-points">${p.features.slice(0, 3).map(f => `<li>${esc(f)}</li>`).join('')}</ul>
-                    <div class="feat-actions">
-                        <button class="btn btn-solid btn-sm" type="button" onclick="openModal('dev',${i})">자세히 보기 ${ARROW}</button>
-                        ${p.live ? `<a class="btn btn-ghost btn-sm" href="${p.live}" target="_blank" rel="noopener">라이브 ↗</a>` : ''}
-                    </div>
-                </div>
-                <div class="feat-media">${videoFacade(p.video)}${ytLink(p.video)}</div>`;
+            const names = ['Jari', 'Dojae', '두루문서'];
+            const cards = names.map((name, n) => {
+                const i = devProjects.findIndex(p => shortTitle(p.title) === name);
+                if (i < 0) return '';
+                const p = devProjects[i], meta = presentation[name];
+                const media = p.video ? `<div class="feat-media">${videoFacade(p.video)}${ytLink(p.video)}</div>`
+                    : `<button class="case-image ${name === 'Dojae' ? 'is-phone' : ''}" type="button" data-project="${esc(name)}" aria-label="${esc(p.title)} 자세히 보기"><img src="${meta.cover}" alt="${meta.alt}" loading="lazy" decoding="async">${name === 'Dojae' ? '<span class="phone-annotation">출결부터 소통까지.<br><b>일상의 도구로.</b></span>' : ''}</button>`;
+                return `<article class="case-study case-${n}">
+                    ${media}<div class="case-copy"><div class="case-meta"><span>0${n+1} / ${meta.kind}</span><span>${isRunning(p) ? '● 운영 중' : '직접 개발'}</span></div>
+                    <h3><button type="button" data-project="${esc(name)}">${esc(name)} <span aria-hidden="true">↗</span></button></h3>
+                    <p>${esc(p.tagline)}</p><div class="case-result">${meta.result}</div><div class="case-bottom"><span>${p.tech.slice(0,3).map(esc).join(' · ')}</span><button type="button" class="text-link" data-project="${esc(name)}">프로젝트 이야기 ${ARROW}</button></div></div>
+                </article>`;
+            });
+            document.getElementById('featured').innerHTML = cards[0];
+            document.getElementById('selectedGrid').innerHTML = cards.slice(1).join('');
         }
 
-        function renderDev() {
-            document.getElementById('devGrid').innerHTML = devProjects.map((p, i) => {
-                const badges = [
-                    p.live ? '<span class="badge live"><i></i>LIVE</span>' : '',
-                    p.video ? '<span class="badge">▶ 영상</span>' : '',
-                    p.code ? '<span class="badge">&lt;/&gt; 코드</span>' : ''
-                ].join('');
-                const tags = p.tech.slice(0, 4).map(t => `<span class="p-tag">${esc(t)}</span>`).join('');
-                const live = p.live
-                    ? `<a class="p-live" href="${p.live}" target="_blank" rel="noopener" onclick="event.stopPropagation()" onkeydown="event.stopPropagation()">라이브 ↗</a>`
-                    : '';
-                return `
-                <article class="p-card reveal" style="--tint:${p.accent};--d:${((i % 3) * 0.08).toFixed(2)}s"
-                         tabindex="0" role="button" aria-label="${esc(p.title)} 자세히 보기"
-                         onclick="openModal('dev',${i})" ${keyOpen('dev', i)}>
-                    <div class="p-visual">
-                        <span class="p-icon" aria-hidden="true">${p.emoji}</span>
-                        ${badges ? `<div class="p-badges">${badges}</div>` : ''}
-                    </div>
-                    <div class="p-body">
-                        <span class="p-period">${esc(p.period)}</span>
-                        <h3>${esc(p.title)}</h3>
-                        <p class="p-tagline">${esc(p.tagline)}</p>
-                        <div class="p-tags">${tags}</div>
-                        <div class="p-foot"><span class="p-more">자세히 보기 ${ARROW}</span>${live}</div>
-                    </div>
-                </article>`;
+        function renderDev(filter = 'all') {
+            const projects = devProjects.map((p,i) => ({p,i})).filter(({p}) => filter !== 'running' || isRunning(p));
+            document.getElementById('devGrid').innerHTML = projects.map(({p,i}) => {
+                const meta = presentation[shortTitle(p.title)];
+                const cover = meta ? `<img src="${meta.cover}" alt="${meta.alt}" loading="lazy" decoding="async">` : `<span class="archive-monogram" aria-hidden="true">${String(i+1).padStart(2,'0')}</span>`;
+                return `<article class="archive-item"><div class="archive-cover" style="--tint:${p.accent}">${cover}</div><div class="archive-copy"><span class="p-period">${esc(p.period)}${isRunning(p) && !/운영 중/.test(p.period)?' · 운영 중':''}</span><h3><button type="button" onclick="openModal('dev',${i})">${esc(p.title)} <span aria-hidden="true">↗</span></button></h3><p>${esc(p.tagline)}</p><span class="archive-tech">${p.tech.slice(0,3).map(esc).join(' · ')}</span></div>${p.live?`<a class="archive-live" href="${esc(p.live)}" target="_blank" rel="noopener">라이브 ↗</a>`:''}</article>`;
             }).join('');
+            document.getElementById('archiveResult').textContent = `${projects.length}개의 프로젝트`;
         }
+        document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
+            document.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed',String(b === button)));
+            renderDev(button.dataset.filter);
+        }));
 
         /* '2025.04.08 ~ 04.11' 같은 표기에서 시작 시점을 숫자로 뽑는다 (정렬·연도 묶음용) */
         function activityStart(period) {
@@ -1226,6 +1194,7 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
         }
 
         function renderActivities() {
+            document.getElementById('activityHighlights').innerHTML = activities.map((a,i)=>({a,i})).filter(({a})=>a.star).map(({a,i},n)=>`<article class="activity-highlight"><span class="activity-number">0${n+1}</span><span class="p-period">${esc(a.period)}</span><h3><button type="button" onclick="openModal('act',${i})">${esc(a.title)} <span aria-hidden="true">↗</span></button></h3><p>${esc(a.desc)}</p><div class="tl-tags">${a.tags.slice(0,3).map(t=>`<span class="tl-tag">${esc(t)}</span>`).join('')}</div></article>`).join('');
             const items = activities
                 .map((a, i) => ({ a, i, at: activityStart(a.period) }))
                 .sort((x, y) => y.at - x.at);
@@ -1288,8 +1257,10 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
 
             // 사진
             const gWrap = document.getElementById('modalGalleryWrap');
-            if (d.shots && d.shots.length) {
-                document.getElementById('modalGallery').innerHTML = d.shots.map(sh =>
+            const meta = type === 'dev' ? presentation[shortTitle(d.title)] : null;
+            const shots = d.shots || (meta && !d.video ? [{ src: meta.cover, cap: meta.alt }] : []);
+            if (shots.length) {
+                document.getElementById('modalGallery').innerHTML = shots.map(sh =>
                     `<figure class="modal-shot"><img src="${esc(sh.src)}" alt="${esc(sh.cap)}" loading="lazy"><figcaption>${esc(sh.cap)}</figcaption></figure>`
                 ).join('');
                 gWrap.style.display = 'block';
@@ -1333,6 +1304,7 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
             document.getElementById('modalScroll').scrollTop = 0;
             modal.classList.add('show');
             modal.setAttribute('aria-hidden', 'false');
+            document.querySelectorAll('body > :not(#modal):not(script)').forEach(el => { el.inert = true; });
             document.body.style.overflow = 'hidden';
             setTimeout(() => document.getElementById('modalClose').focus({ preventScroll: true }), 60);
         }
@@ -1341,6 +1313,7 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
             if (!modal.classList.contains('show')) return;
             modal.classList.remove('show');
             modal.setAttribute('aria-hidden', 'true');
+            document.querySelectorAll('body > [inert]').forEach(el => { el.inert = false; });
             document.body.style.overflow = '';
             // 재생 중이던 영상은 썸네일로 되돌려 소리를 끊는다 (높이는 그대로라 닫히는 동안 덜컹이지 않는다)
             const slot = modalVideo.querySelector('.video-slot');
@@ -1371,6 +1344,7 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
         const navToggle = document.getElementById('navToggle');
         function setMenu(open) {
             navMenu.classList.toggle('open', open);
+            navMenu.inert = window.innerWidth <= 860 && !open;
             navToggle.setAttribute('aria-expanded', String(open));
             navToggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
         }
@@ -1379,7 +1353,10 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
         document.addEventListener('click', e => {
             if (navMenu.classList.contains('open') && !e.target.closest('#navMenu, #navToggle')) setMenu(false);
         });
-        window.addEventListener('resize', () => { if (window.innerWidth > 860) setMenu(false); });
+        setMenu(false);
+        window.addEventListener('resize', () => setMenu(window.innerWidth <= 860 && navMenu.classList.contains('open')));
+        navToggle.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+        navMenu.addEventListener('keydown', e => { if (e.key === 'Escape') { setMenu(false); navToggle.focus(); } });
         const syncNav = () => navEl.classList.toggle('scrolled', window.scrollY > 8);
         syncNav();
         window.addEventListener('scroll', syncNav, { passive: true });
@@ -1391,7 +1368,7 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
         function applyTheme(t, save) {
             root.setAttribute('data-theme', t);
             themeToggle.setAttribute('aria-label', t === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환');
-            if (metaTheme) metaTheme.setAttribute('content', t === 'dark' ? '#0b0d10' : '#ffffff');
+            if (metaTheme) metaTheme.setAttribute('content', t === 'dark' ? '#121915' : '#f7f7f2');
             if (save) { try { localStorage.setItem('theme', t); } catch (e) { } }
         }
         applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', false);
@@ -1401,58 +1378,8 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
         function initReveal() {
             const io = new IntersectionObserver((entries) => {
                 entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
-            }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+            }, { threshold: 0, rootMargin: '0px 0px -24px 0px' });
             document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-        }
-
-        /* ========== 숫자가 0부터 올라간다 ========== */
-        function initCountUp() {
-            const nums = document.querySelectorAll('.stat .num');
-            if (!nums.length) return;
-            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-            const io = new IntersectionObserver((entries) => {
-                entries.forEach(e => {
-                    if (!e.isIntersecting) return;
-                    io.unobserve(e.target);
-                    const el = e.target;
-                    const raw = el.textContent.trim();
-                    const target = parseInt(raw, 10);
-                    if (!Number.isFinite(target)) return;
-                    const suffix = raw.replace(/^\d+/, '');   // '60+' 의 '+' 를 지킨다
-                    const t0 = performance.now(), dur = 1100;
-                    el.textContent = '0' + suffix;
-                    (function step(t) {
-                        const k = Math.min((t - t0) / dur, 1);
-                        const eased = 1 - Math.pow(1 - k, 3);
-                        el.textContent = Math.round(target * eased) + suffix;
-                        if (k < 1) requestAnimationFrame(step);
-                    })(t0);
-                });
-            }, { threshold: 0.5 });
-            nums.forEach(el => io.observe(el));
-        }
-
-        /* ========== 히어로 카드 — 마우스를 따라 겹겹이 조금씩 움직인다 ========== */
-        function initParallax() {
-            const hero = document.getElementById('hero');
-            const layers = [...document.querySelectorAll('.hero-visual .parallax')];
-            if (!hero || !layers.length) return;
-            if (!matchMedia('(pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            let raf = 0, mx = 0, my = 0;
-            hero.addEventListener('pointermove', e => {
-                mx = e.clientX / window.innerWidth - 0.5;
-                my = e.clientY / window.innerHeight - 0.5;
-                if (raf) return;
-                raf = requestAnimationFrame(() => {
-                    raf = 0;
-                    layers.forEach(l => {
-                        const d = +l.dataset.depth || 10;
-                        l.style.transform = `translate3d(${(-mx * d).toFixed(1)}px, ${(-my * d).toFixed(1)}px, 0)`;
-                    });
-                });
-            });
-            hero.addEventListener('pointerleave', () => layers.forEach(l => { l.style.transform = ''; }));
         }
 
         /* ========== 좌측 인덱스 레일 ==========
@@ -1488,7 +1415,7 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
                     if (o.p > 0 && o.p < 1) active = i;
                 });
                 // 섹션 사이 틈에 있으면 가장 가까운 쪽을 잡아둔다
-                if (active < 0) active = items[0].p <= 0 ? 0 : items.length - 1;
+                if (active < 0) { active = 0; items.forEach((o,i) => { if (o.sec.getBoundingClientRect().top + y <= probe) active = i; }); }
 
                 // 페이지 끝에서는 마지막 눈금을 끝까지 채운다.
                 if (y + window.innerHeight >= document.documentElement.scrollHeight - 2) {
@@ -1515,6 +1442,7 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
                 if (!ticking) { ticking = true; requestAnimationFrame(sync); }
             }, { passive: true });
             window.addEventListener('resize', sync);
+            new ResizeObserver(sync).observe(document.querySelector('main'));
         }
 
         /* ========== 문장을 단어로 쪼갠다 ==========
@@ -1615,16 +1543,14 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
         }
 
         /* ========== 초기화 ========== */
-        renderNow();
-        renderMarquee();
+        syncCounts();
+        document.querySelectorAll('.skill-tag[data-skill]').forEach(el => { el.tabIndex = 0; el.setAttribute('aria-label', el.textContent + ': ' + el.dataset.skill); });
         renderFeatured();
         renderDev();
         renderActivities();
         initReveal();
-        initParallax();
-        initCountUp();
         initIndexRail();
-        initWordRise();
+        // Headings stay immediately readable; motion is reserved for the opening and closing.
         initClosing();
     </script>
 </body>
