@@ -6,11 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>전경준 · Portfolio</title>
     <meta name="description" content="호기심에서 시작해서 쓰이는 것으로 끝냅니다. 전경준의 프로젝트, 실제 운영 서비스, 그리고 만드는 과정.">
-    <meta name="theme-color" content="#f7f7f2">
+    <meta name="theme-color" content="#eff6ff">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <link rel="stylesheet" href="common.css">
+    <script src="glass.js" defer></script>
     <script>
         /* 첫 화면이 그려지기 전에 테마를 정해 깜빡임을 막는다 */
         (function () {
@@ -27,7 +28,7 @@
     <!-- ============ 네비게이션 ============ -->
     <header class="nav" id="nav">
         <div class="nav-inner">
-            <a href="#hero" class="nav-logo" aria-label="맨 위로"><span class="logo-mark">J</span><span>JeonKJ<span class="logo-dot">.dev</span></span></a>
+            <a href="#hero" class="nav-logo" aria-label="맨 위로"><img class="logo-mark" src="images/favicon.svg" alt="" width="38" height="38"><span>JeonKJ<span class="logo-dot">.dev</span></span></a>
             <nav class="nav-menu" id="navMenu" aria-label="주 메뉴">
                 <a href="#dev-projects">프로젝트</a>
                 <a href="#impact">성과</a>
@@ -62,27 +63,56 @@
     <main>
     <section id="hero" class="hero">
         <div class="container">
-            <div class="studio-heading"><span>JEON KYUNG JUN · PORTFOLIO</span><span class="studio-edition">SELECTED WORKS / 2025—2026</span></div>
             <div class="hero-inner">
                 <div class="hero-copy">
                     <p class="hero-byline"><i class="pulse" aria-hidden="true"></i>전경준, 학생이자 개발자</p>
                     <h1 class="hero-title"><span class="line">호기심에서</span><span class="line">시작해서,</span><span class="line hero-name">쓰이는 것으로.</span></h1>
                     <p class="hero-lead">배운 것을 <strong>직접 코드로 만들어</strong><br>세상에 내놓는 개발자입니다.</p>
-                    <div class="hero-cta"><a href="#dev-projects" class="btn btn-solid">만든 것 둘러보기 <span aria-hidden="true">↗</span></a><a href="#about" class="hero-about">어떤 사람이냐면요 <span aria-hidden="true">↓</span></a></div>
+                    <div class="hero-cta">
+                        <a href="#dev-projects" class="btn btn-solid">만든 것 둘러보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+                        <a href="#about" class="btn btn-ghost">어떤 사람이냐면요</a>
+                    </div>
                 </div>
                 <div class="hero-visual" aria-label="직접 만든 프로젝트 미리보기">
-                    <div class="orbit" aria-hidden="true"><span>✦</span></div>
-                    <div class="studio-coordinate" aria-hidden="true">CURIOSITY → CODE → EVERYDAY</div>
-                    <button class="desk-window desk-main" type="button" data-project="두루문서" aria-label="두루문서 프로젝트 자세히 보기">
-                        <span class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>durudocs.hwp</span><span>↗</span></span>
+                    <button class="desk-window" type="button" data-project="두루문서" aria-label="두루문서 프로젝트 자세히 보기">
+                        <span class="window-bar"><span class="window-dots" aria-hidden="true"></span>두루문서<span aria-hidden="true">↗</span></span>
                         <img src="images/projects/durudocs.jpg" width="1440" height="960" alt="직접 만든 두루문서 편집기에서 샘플 문서를 편집하는 화면" fetchpriority="high">
-                        <span class="desk-caption">01 / 두루문서 <span>문서를 자유롭게.</span></span>
                     </button>
-                    <button class="desk-phone" type="button" data-project="Dojae" aria-label="Dojae 프로젝트 자세히 보기"><img src="images/projects/dojae.png" width="1320" height="2868" alt="Dojae 앱의 초기 출결과 일정 화면 · 2026년 5월"><span>Dojae · 매일 쓰이는 앱</span></button>
-                    <div class="desk-note" aria-hidden="true"><svg viewBox="0 0 92 60" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 39L18 12l17 11q11-5 22 0l17-11-3 27q-25 23-50 0Z"/><path d="M31 34h1m27 0h1M42 39l4 3 4-3m-4 3v4m-29-8-12-3m13 10L5 48m70-10 12-3m-13 10 13 3"/></svg><span>작은 호기심도<br>일단 만들어보기.</span></div>
+                    <button class="desk-phone" type="button" data-project="Dojae" aria-label="Dojae 프로젝트 자세히 보기"><img src="images/projects/dojae.png" width="1320" height="2868" alt="Dojae 앱의 초기 출결과 일정 화면 · 2026년 5월"></button>
+                    <div class="project-dock" role="group" aria-label="프로젝트 바로 열기">
+                        <button type="button" data-project="Jari" aria-label="Jari 상세 보기">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <path fill="#fff" d="M15 31V19q0-9 9-9h16q9 0 9 9v12q-3 5-8 5H23q-5 0-8-5Z"/>
+                                <path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M32 32v21m-12 0h24"/>
+                                <rect x="10" y="34" width="44" height="10" rx="5" fill="#ffedbd"/><rect x="10" y="34" width="44" height="7" rx="3.5" fill="#fff"/>
+                            </svg><span>Jari</span>
+                        </button>
+                        <button type="button" data-project="Dojae" aria-label="Dojae 상세 보기">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <rect x="10" y="13" width="44" height="42" rx="11" fill="#fff"/>
+                                <path d="M21 10v9m22-9v9" stroke="#baffec" stroke-width="5" stroke-linecap="round"/>
+                                <path d="m21 35 8 8 15-16" fill="none" stroke="#00af88" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+                            </svg><span>Dojae</span>
+                        </button>
+                        <button type="button" data-project="두루문서" aria-label="두루문서 상세 보기">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <rect x="13" y="11" width="34" height="44" rx="6" transform="rotate(-13 30 33)" fill="#aee5ff"/>
+                                <path fill="white" d="M23 9h16l12 12v27q0 6-6 6H23q-6 0-6-6V15q0-6 6-6Z"/><path d="M39 9v8q0 4 4 4h8Z" fill="#aeceff"/>
+                                <path d="M25 28h18M25 35h18M25 42h11" stroke="#247dff" stroke-width="3.3" stroke-linecap="round"/>
+                            </svg><span>두루문서</span>
+                        </button>
+                        <button type="button" data-project="Rhythm Lab V" aria-label="Rhythm Lab V 상세 보기">
+                            <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M11 29v6m8-14v22m9-31v40m9-28v16m9-22v28m8-18v8" fill="none" stroke="white" stroke-width="5.3" stroke-linecap="round"/></svg><span>Rhythm Lab V</span>
+                        </button>
+                        <button type="button" data-project="Stockfish 복기" aria-label="Stockfish 복기 상세 보기">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <path fill="#fff" fill-rule="evenodd" d="M17 47c1-8 15-12 14-20l-13 9-8-6 12-16 7-1-1-7c19 4 21 15 21 29v12Zm7-26a2 2 0 1 0 0-.1Z"/>
+                                <path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M16 53h34"/>
+                            </svg><span>Stockfish 복기</span>
+                        </button>
+                    </div>
                 </div>
             </div>
-            <div class="hero-bottom"><span><b data-count="projects">15</b>개의 프로젝트, 계속 만드는 중</span><a href="#dev-projects">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
         </div>
     </section>
 
@@ -1368,7 +1398,7 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
         function applyTheme(t, save) {
             root.setAttribute('data-theme', t);
             themeToggle.setAttribute('aria-label', t === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환');
-            if (metaTheme) metaTheme.setAttribute('content', t === 'dark' ? '#121915' : '#f7f7f2');
+            if (metaTheme) metaTheme.setAttribute('content', getComputedStyle(root).getPropertyValue('--bg').trim());
             if (save) { try { localStorage.setItem('theme', t); } catch (e) { } }
         }
         applyTheme(root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light', false);
@@ -1397,7 +1427,15 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
             if (!items.length) return;
             const hero = document.getElementById('hero');
             const navLinks = [...document.querySelectorAll('#navMenu a')];
+            let currentLink = null;
             let ticking = false;
+
+            function positionTab() {
+                if (!currentLink || window.innerWidth <= 860) return;
+                navMenu.style.setProperty('--tab-x', currentLink.offsetLeft + 'px');
+                navMenu.style.setProperty('--tab-width', currentLink.offsetWidth + 'px');
+            }
+            new ResizeObserver(positionTab).observe(navMenu);
 
             function sync() {
                 ticking = false;
@@ -1434,7 +1472,13 @@ fun update(deltaSeconds: Double, screenWidth: Double, screenHeight: Double) {
                 });
 
                 const href = items[active].a.getAttribute('href');
-                navLinks.forEach(a => a.classList.toggle('active', past && a.getAttribute('href') === href));
+                const next = past ? navLinks.find(a => a.getAttribute('href') === href) : null;
+                if (next !== currentLink) {
+                    currentLink?.removeAttribute('aria-current');
+                    currentLink = next;
+                    currentLink?.setAttribute('aria-current', 'location');
+                    positionTab();
+                }
             }
 
             sync();
